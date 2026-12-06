@@ -57,8 +57,22 @@ pip install -r requirements.txt
 
 docker compose up -d
 ```
+### Check Services are up
+```
+docker compose ps
+```
 Once the services and up and running
+
+### Create Topics on the Control Centre
 launch the control centre via url ```http://localhost:9021```
+
+From the Control Centre UI
+- Create a topics with 3 partitions
+  - Topic1: ```messages_with_key```
+  - Topic2: ```messages_without_key```
+  - All the Topics should have 3 partitions
+- ⁠write a message with key to see if the same message with the same key goes into the same partition 
+- ⁠try without key and see if the messages are going to be distributed in a round robin fashion
 
 ### Run the producers applications
 ```
@@ -67,4 +81,4 @@ python producer.py
 python producer_key.py
 ```
 
-Goto to the control centre and check the message logs to see how the events are stored in the partitions.
+Goto to the control center and check the kafka message logs to see how the events are stored in the partitions for the two producers.
