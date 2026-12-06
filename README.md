@@ -64,17 +64,18 @@ docker compose ps
 Once the services and up and running
 
 ### Create Topics on the Control Centre
-launch the control centre via url ```http://localhost:9021```
+launch the Kafka control center via URL ```http://localhost:9021```
 
 From the Control Centre UI
-- Create a topics with 3 partitions
-  - Topic1: ```messages_with_key```
-  - Topic2: ```messages_without_key```
-  - All the Topics should have 3 partitions
-- ⁠write a message with key to see if the same message with the same key goes into the same partition 
-- ⁠try without key and see if the messages are going to be distributed in a round robin fashion
+Create a topics with 3 partitions
+- Topic1: ```messages_with_key```
+- Topic2: ```messages_without_key```
+- All the Topics should have 3 partitions
 
 ### Run the producers applications
+- ⁠write a message with key to see if the same message with the same key goes into the same partition 
+- ⁠try without key and see if the messages are going to be distributed in a round robin fashion
+  
 ```
 python producer.py
 
