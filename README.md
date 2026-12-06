@@ -28,9 +28,16 @@ Why does this matter?
 ✅ Consistency: Related events can be processed sequentially by consumers.
 
 
-Real-world applications of Key-Based Partitioning in Kafka.
-Payment processing, customer activity tracking, inventory updates, and fraud detection.
+### Real-world applications of Key-Based Partitioning in Kafka.
 
-💡 Key takeaway: A Kafka message key is not just metadata. It helps determine where an event is stored and can influence how reliably related events are processed.
+- Payment processing
+- Customer activity tracking
+- Inventory updates
+- Fraud detection.
 
-Remember, #Kafka guarantees ordering within a partition, not across multiple partitions. As data engineers, understanding when to use a message key is essential when designing reliable streaming pipelines.
+###💡 Key takeaway: 
+- A Kafka message key is not just metadata
+- It helps determine where an event is stored
+- Can influence how reliably related events are processed.
+
+Kafka guarantees ordering within a partition, not across multiple partitions. As data engineers, understanding when to use a message key is essential when designing reliable streaming pipelines.
