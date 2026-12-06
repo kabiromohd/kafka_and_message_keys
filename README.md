@@ -35,9 +35,36 @@ Why does this matter?
 - Inventory updates
 - Fraud detection.
 
-###💡 Key takeaway: 
+### Key takeaway: 
 - A Kafka message key is not just metadata
 - It helps determine where an event is stored
 - Can influence how reliably related events are processed.
 
 Kafka guarantees ordering within a partition, not across multiple partitions. As data engineers, understanding when to use a message key is essential when designing reliable streaming pipelines.
+
+### Reproducibility Instructions
+
+```
+git clone https://github.com/kabiromohd/kafka_and_message_keys.git
+
+cd kafka_and_message_keys
+
+python -m venv env
+
+source env/bin/activate
+
+pip install -r requirements.txt
+
+docker compose up -d
+```
+Once the services and up and running
+launch the control centre via url ```http://localhost:9021```
+
+### Run the producers applications
+```
+python producer.py
+
+python producer_key.py
+```
+
+Goto to the control centre and check the message logs to see how the events are stored in the partitions.
