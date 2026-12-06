@@ -1,0 +1,761 @@
+2026-10-23 23:05:14,351 | INFO | __main__ | <module> | Starting producer with config: {'bootstrap.servers': 'localhost:9092', 'client.id': 'demo_producer', 'acks': 'all', 'compression.type': 'none', 'retry.backoff.ms': 1000, 'retry.backoff.max.ms': 5000, 'message.timeout.ms': 10000, 'linger.ms': 100, 'batch.num.messages': 1000}
+2026-10-23 23:05:15,581 | INFO | __main__ | <module> | {'index': 0, 'name': 'Francisco Lewis', 'phone_number': '419-294-3545x6206', 'occupation': 'Horticultural consultant', 'country': 'Lithuania', 'continent': ('41.15612', '1.10687', 'Reus', 'ES', 'Europe/Madrid')} successfully produced
+2026-10-23 23:05:15,581 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:16,582 | INFO | __main__ | <module> | {'index': 1, 'name': 'Bernard Palmer', 'phone_number': '890.887.8587', 'occupation': 'Ecologist', 'country': 'French Southern Territories', 'continent': ('12.95629', '78.27539', 'Robertsonpet', 'IN', 'Asia/Kolkata')} successfully produced
+2026-10-23 23:05:16,582 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:17,584 | INFO | __main__ | <module> | {'index': 2, 'name': 'Mark Shaw', 'phone_number': '9566307765', 'occupation': 'Surveyor, insurance', 'country': 'Bermuda', 'continent': ('30.46907', '70.96699', 'Kot Addu', 'PK', 'Asia/Karachi')} successfully produced
+2026-10-23 23:05:17,584 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:17,585 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:17,586 | INFO | __main__ | delivery_report | At 23:05:17,               your message was delivered to topic => demo_topic,               partition => [0], offset = 0
+2026-10-23 23:05:17,586 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:17,587 | INFO | __main__ | delivery_report | At 23:05:17,               your message was delivered to topic => demo_topic,               partition => [0], offset = 1
+2026-10-23 23:05:17,588 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:17,588 | INFO | __main__ | delivery_report | At 23:05:17,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 0
+2026-10-23 23:05:17,589 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:17,590 | INFO | __main__ | delivery_report | At 23:05:17,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 1
+2026-10-23 23:05:18,592 | INFO | __main__ | <module> | {'index': 3, 'name': 'Mr. Robert Hunt DDS', 'phone_number': '4342025384', 'occupation': 'Licensed conveyancer', 'country': 'Nicaragua', 'continent': ('10.10649', '76.35484', 'Alwaye', 'IN', 'Asia/Kolkata')} successfully produced
+2026-10-23 23:05:18,593 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:18,594 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:18,595 | INFO | __main__ | delivery_report | At 23:05:18,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 2
+2026-10-23 23:05:18,596 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:18,597 | INFO | __main__ | delivery_report | At 23:05:18,               your message was delivered to topic => demo_topic,               partition => [0], offset = 2
+2026-10-23 23:05:19,599 | INFO | __main__ | <module> | {'index': 4, 'name': 'Jennifer Walker', 'phone_number': '001-266-496-8647x187', 'occupation': 'Camera operator', 'country': 'Central African Republic', 'continent': ('-20.87306', '-48.29694', 'Viradouro', 'BR', 'America/Sao_Paulo')} successfully produced
+2026-10-23 23:05:19,600 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:19,600 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:19,600 | INFO | __main__ | delivery_report | At 23:05:19,               your message was delivered to topic => demo_topic,               partition => [0], offset = 3
+2026-10-23 23:05:19,601 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:19,601 | INFO | __main__ | delivery_report | At 23:05:19,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 3
+2026-10-23 23:05:20,602 | INFO | __main__ | <module> | {'index': 5, 'name': 'Justin Walker', 'phone_number': '001-926-604-4982x06971', 'occupation': 'Museum/gallery conservator', 'country': 'Guam', 'continent': ('37.52487', '-77.55777', 'Bon Air', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:05:20,602 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:20,602 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:20,603 | INFO | __main__ | delivery_report | At 23:05:20,               your message was delivered to topic => demo_topic,               partition => [0], offset = 4
+2026-10-23 23:05:20,603 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:20,603 | INFO | __main__ | delivery_report | At 23:05:20,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 4
+2026-10-23 23:05:21,604 | INFO | __main__ | <module> | {'index': 6, 'name': 'Gina Serrano', 'phone_number': '6684966037', 'occupation': 'Forest/woodland manager', 'country': 'Bolivia', 'continent': ('38.96372', '-76.99081', 'Chillum', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:05:21,604 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:21,605 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:21,605 | INFO | __main__ | delivery_report | At 23:05:21,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 5
+2026-10-23 23:05:21,606 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:21,607 | INFO | __main__ | delivery_report | At 23:05:21,               your message was delivered to topic => demo_topic,               partition => [0], offset = 5
+2026-10-23 23:05:22,609 | INFO | __main__ | <module> | {'index': 7, 'name': 'Alicia Roy', 'phone_number': '+1-329-455-5314', 'occupation': 'IT sales professional', 'country': 'Senegal', 'continent': ('24.41288', '76.56719', 'Aklera', 'IN', 'Asia/Kolkata')} successfully produced
+2026-10-23 23:05:22,610 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:22,610 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:22,610 | INFO | __main__ | delivery_report | At 23:05:22,               your message was delivered to topic => demo_topic,               partition => [0], offset = 6
+2026-10-23 23:05:22,611 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:22,611 | INFO | __main__ | delivery_report | At 23:05:22,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 6
+2026-10-23 23:05:23,613 | INFO | __main__ | <module> | {'index': 8, 'name': 'Erica Schmidt', 'phone_number': '287-787-2075x763', 'occupation': 'Programme researcher, broadcasting/film/video', 'country': 'Senegal', 'continent': ('9.92787', '-84.13722', 'San Rafael', 'CR', 'America/Costa_Rica')} successfully produced
+2026-10-23 23:05:23,613 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:23,614 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:23,615 | INFO | __main__ | delivery_report | At 23:05:23,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 7
+2026-10-23 23:05:23,615 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:23,616 | INFO | __main__ | delivery_report | At 23:05:23,               your message was delivered to topic => demo_topic,               partition => [0], offset = 7
+2026-10-23 23:05:24,618 | INFO | __main__ | <module> | {'index': 9, 'name': 'Megan Jones', 'phone_number': '001-497-478-1997x8913', 'occupation': 'Teacher, adult education', 'country': 'Austria', 'continent': ('-34.74785', '-58.70072', 'Pontevedra', 'AR', 'America/Argentina/Buenos_Aires')} successfully produced
+2026-10-23 23:05:24,618 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:24,619 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:24,620 | INFO | __main__ | delivery_report | At 23:05:24,               your message was delivered to topic => demo_topic,               partition => [0], offset = 8
+2026-10-23 23:05:24,620 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:24,621 | INFO | __main__ | delivery_report | At 23:05:24,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 8
+2026-10-23 23:05:25,623 | INFO | __main__ | <module> | {'index': 10, 'name': 'Brandon Adams', 'phone_number': '371-641-9011', 'occupation': 'Oncologist', 'country': 'Mauritania', 'continent': ('-23.7975', '-48.59278', 'Buri', 'BR', 'America/Sao_Paulo')} successfully produced
+2026-10-23 23:05:25,623 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:25,623 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:25,624 | INFO | __main__ | delivery_report | At 23:05:25,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 9
+2026-10-23 23:05:25,624 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:25,624 | INFO | __main__ | delivery_report | At 23:05:25,               your message was delivered to topic => demo_topic,               partition => [0], offset = 9
+2026-10-23 23:05:26,625 | INFO | __main__ | <module> | {'index': 11, 'name': 'Heather Miller', 'phone_number': '780-521-9041x97410', 'occupation': 'Brewing technologist', 'country': 'Portugal', 'continent': ('38.55632', '69.01354', 'Vahdat', 'TJ', 'Asia/Dushanbe')} successfully produced
+2026-10-23 23:05:26,625 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:26,626 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:26,626 | INFO | __main__ | delivery_report | At 23:05:26,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 10
+2026-10-23 23:05:26,626 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:26,627 | INFO | __main__ | delivery_report | At 23:05:26,               your message was delivered to topic => demo_topic,               partition => [0], offset = 10
+2026-10-23 23:05:27,628 | INFO | __main__ | <module> | {'index': 12, 'name': 'Heather Robinson', 'phone_number': '+1-395-788-4743', 'occupation': 'Site engineer', 'country': 'Italy', 'continent': ('53.59337', '9.47629', 'Stade', 'DE', 'Europe/Berlin')} successfully produced
+2026-10-23 23:05:27,628 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:27,629 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:27,629 | INFO | __main__ | delivery_report | At 23:05:27,               your message was delivered to topic => demo_topic,               partition => [0], offset = 11
+2026-10-23 23:05:27,629 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:27,630 | INFO | __main__ | delivery_report | At 23:05:27,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 11
+2026-10-23 23:05:28,631 | INFO | __main__ | <module> | {'index': 13, 'name': 'Stephanie Jones', 'phone_number': '(929)582-9169x471', 'occupation': 'Pensions consultant', 'country': 'Guernsey', 'continent': ('49.738430', '13.373637', 'Plzeň', 'CZ', 'Europe/Prague')} successfully produced
+2026-10-23 23:05:28,631 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:28,632 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:28,632 | INFO | __main__ | delivery_report | At 23:05:28,               your message was delivered to topic => demo_topic,               partition => [0], offset = 12
+2026-10-23 23:05:28,632 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:28,632 | INFO | __main__ | delivery_report | At 23:05:28,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 12
+2026-10-23 23:05:29,633 | INFO | __main__ | <module> | {'index': 14, 'name': 'Kimberly Cunningham', 'phone_number': '573.666.8185x511', 'occupation': 'Hydrologist', 'country': 'Bouvet Island (Bouvetoya)', 'continent': ('47.76232', '-122.2054', 'Bothell', 'US', 'America/Los_Angeles')} successfully produced
+2026-10-23 23:05:29,634 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:29,634 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:29,634 | INFO | __main__ | delivery_report | At 23:05:29,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 13
+2026-10-23 23:05:29,635 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:29,635 | INFO | __main__ | delivery_report | At 23:05:29,               your message was delivered to topic => demo_topic,               partition => [0], offset = 13
+2026-10-23 23:05:30,636 | INFO | __main__ | <module> | {'index': 15, 'name': 'Marie Campbell', 'phone_number': '511-994-4815x4634', 'occupation': 'Lighting technician, broadcasting/film/video', 'country': 'Dominican Republic', 'continent': ('50.11861', '-5.53715', 'Penzance', 'GB', 'Europe/London')} successfully produced
+2026-10-23 23:05:30,637 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:30,637 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:30,637 | INFO | __main__ | delivery_report | At 23:05:30,               your message was delivered to topic => demo_topic,               partition => [0], offset = 14
+2026-10-23 23:05:30,637 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:30,637 | INFO | __main__ | delivery_report | At 23:05:30,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 14
+2026-10-23 23:05:31,639 | INFO | __main__ | <module> | {'index': 16, 'name': 'Tara Robertson', 'phone_number': '(384)402-6575x26417', 'occupation': 'Scientist, research (maths)', 'country': 'Tanzania', 'continent': ('25.6439', '77.9129', 'Narwar', 'IN', 'Asia/Kolkata')} successfully produced
+2026-10-23 23:05:31,639 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:31,639 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:31,640 | INFO | __main__ | delivery_report | At 23:05:31,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 15
+2026-10-23 23:05:31,640 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:31,640 | INFO | __main__ | delivery_report | At 23:05:31,               your message was delivered to topic => demo_topic,               partition => [0], offset = 15
+2026-10-23 23:05:32,641 | INFO | __main__ | <module> | {'index': 17, 'name': 'Anita Allen', 'phone_number': '001-659-368-1579x2991', 'occupation': 'Chartered loss adjuster', 'country': 'British Indian Ocean Territory (Chagos Archipelago)', 'continent': ('0.46005', '34.11169', 'Busia', 'KE', 'Africa/Nairobi')} successfully produced
+2026-10-23 23:05:32,641 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:32,642 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:32,642 | INFO | __main__ | delivery_report | At 23:05:32,               your message was delivered to topic => demo_topic,               partition => [0], offset = 16
+2026-10-23 23:05:32,642 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:32,642 | INFO | __main__ | delivery_report | At 23:05:32,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 16
+2026-10-23 23:05:33,643 | INFO | __main__ | <module> | {'index': 18, 'name': 'Kimberly Mcintosh', 'phone_number': '924-514-8584x436', 'occupation': 'Copy', 'country': 'Turks and Caicos Islands', 'continent': ('43.32393', '5.4584', 'Les Olives', 'FR', 'Europe/Paris')} successfully produced
+2026-10-23 23:05:33,644 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:33,644 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:33,645 | INFO | __main__ | delivery_report | At 23:05:33,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 17
+2026-10-23 23:05:33,645 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:33,645 | INFO | __main__ | delivery_report | At 23:05:33,               your message was delivered to topic => demo_topic,               partition => [0], offset = 17
+2026-10-23 23:05:34,646 | INFO | __main__ | <module> | {'index': 19, 'name': 'Rose Diaz', 'phone_number': '(650)933-3547x190', 'occupation': 'Transport planner', 'country': 'Kiribati', 'continent': ('8.56697', '123.33471', 'Dipolog', 'PH', 'Asia/Manila')} successfully produced
+2026-10-23 23:05:34,646 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:34,647 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:34,647 | INFO | __main__ | delivery_report | At 23:05:34,               your message was delivered to topic => demo_topic,               partition => [0], offset = 18
+2026-10-23 23:05:34,647 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:34,647 | INFO | __main__ | delivery_report | At 23:05:34,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 18
+2026-10-23 23:05:35,649 | INFO | __main__ | <module> | {'index': 20, 'name': 'Andrew Austin', 'phone_number': '886.842.9350x96604', 'occupation': 'Nurse, mental health', 'country': 'Armenia', 'continent': ('6.8485', '3.64633', 'Shagamu', 'NG', 'Africa/Lagos')} successfully produced
+2026-10-23 23:05:35,649 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:35,650 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:35,651 | INFO | __main__ | delivery_report | At 23:05:35,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 19
+2026-10-23 23:05:35,651 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:35,651 | INFO | __main__ | delivery_report | At 23:05:35,               your message was delivered to topic => demo_topic,               partition => [0], offset = 19
+2026-10-23 23:05:36,653 | INFO | __main__ | <module> | {'index': 21, 'name': 'Joel Ballard', 'phone_number': '(805)884-7125', 'occupation': 'Probation officer', 'country': 'Swaziland', 'continent': ('48.975658', '14.480255', 'České Budějovice', 'CZ', 'Europe/Prague')} successfully produced
+2026-10-23 23:05:36,653 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:36,653 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:36,654 | INFO | __main__ | delivery_report | At 23:05:36,               your message was delivered to topic => demo_topic,               partition => [0], offset = 20
+2026-10-23 23:05:36,654 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:36,654 | INFO | __main__ | delivery_report | At 23:05:36,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 20
+2026-10-23 23:05:37,655 | INFO | __main__ | <module> | {'index': 22, 'name': 'Caitlin Turner', 'phone_number': '001-720-698-3401x0661', 'occupation': 'Restaurant manager', 'country': 'Seychelles', 'continent': ('38.10558', '-1.86343', 'Caravaca', 'ES', 'Europe/Madrid')} successfully produced
+2026-10-23 23:05:37,655 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:37,656 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:37,656 | INFO | __main__ | delivery_report | At 23:05:37,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 21
+2026-10-23 23:05:37,656 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:37,656 | INFO | __main__ | delivery_report | At 23:05:37,               your message was delivered to topic => demo_topic,               partition => [0], offset = 21
+2026-10-23 23:05:38,658 | INFO | __main__ | <module> | {'index': 23, 'name': 'Caitlin Reed', 'phone_number': '001-376-580-4778', 'occupation': 'Insurance risk surveyor', 'country': 'Nigeria', 'continent': ('33.52253', '-117.70755', 'Laguna Niguel', 'US', 'America/Los_Angeles')} successfully produced
+2026-10-23 23:05:38,658 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:38,658 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:38,659 | INFO | __main__ | delivery_report | At 23:05:38,               your message was delivered to topic => demo_topic,               partition => [0], offset = 22
+2026-10-23 23:05:38,659 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:38,659 | INFO | __main__ | delivery_report | At 23:05:38,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 22
+2026-10-23 23:05:39,660 | INFO | __main__ | <module> | {'index': 24, 'name': 'Tasha Hernandez', 'phone_number': '(414)507-6890x44656', 'occupation': 'Insurance account manager', 'country': 'Cocos (Keeling) Islands', 'continent': ('46.18396', '6.10237', 'Onex', 'CH', 'Europe/Zurich')} successfully produced
+2026-10-23 23:05:39,661 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:39,661 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:39,662 | INFO | __main__ | delivery_report | At 23:05:39,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 23
+2026-10-23 23:05:39,662 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:39,662 | INFO | __main__ | delivery_report | At 23:05:39,               your message was delivered to topic => demo_topic,               partition => [0], offset = 23
+2026-10-23 23:05:40,664 | INFO | __main__ | <module> | {'index': 25, 'name': 'Maria Wyatt', 'phone_number': '+1-939-657-0515x96388', 'occupation': 'IT consultant', 'country': 'Marshall Islands', 'continent': ('51.39148', '-0.29825', 'Surbiton', 'GB', 'Europe/London')} successfully produced
+2026-10-23 23:05:40,665 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:40,665 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:40,665 | INFO | __main__ | delivery_report | At 23:05:40,               your message was delivered to topic => demo_topic,               partition => [0], offset = 24
+2026-10-23 23:05:40,665 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:40,666 | INFO | __main__ | delivery_report | At 23:05:40,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 24
+2026-10-23 23:05:41,667 | INFO | __main__ | <module> | {'index': 26, 'name': 'Donna Lucero', 'phone_number': '+1-623-818-8384x94495', 'occupation': 'Product designer', 'country': 'Bosnia and Herzegovina', 'continent': ('49.41029', '38.15035', 'Svatove', 'UA', 'Europe/Zaporozhye')} successfully produced
+2026-10-23 23:05:41,667 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:41,667 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:41,668 | INFO | __main__ | delivery_report | At 23:05:41,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 25
+2026-10-23 23:05:41,668 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:41,668 | INFO | __main__ | delivery_report | At 23:05:41,               your message was delivered to topic => demo_topic,               partition => [0], offset = 25
+2026-10-23 23:05:42,669 | INFO | __main__ | <module> | {'index': 27, 'name': 'Dana Henry', 'phone_number': '(647)987-2457x865', 'occupation': 'Lighting technician, broadcasting/film/video', 'country': 'Martinique', 'continent': ('41.15376', '-87.88754', 'Bourbonnais', 'US', 'America/Chicago')} successfully produced
+2026-10-23 23:05:42,669 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:42,670 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:42,670 | INFO | __main__ | delivery_report | At 23:05:42,               your message was delivered to topic => demo_topic,               partition => [0], offset = 26
+2026-10-23 23:05:42,670 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:42,670 | INFO | __main__ | delivery_report | At 23:05:42,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 26
+2026-10-23 23:05:43,672 | INFO | __main__ | <module> | {'index': 28, 'name': 'Nicholas Marshall', 'phone_number': '952.274.2803x7085', 'occupation': 'Visual merchandiser', 'country': 'Guinea', 'continent': ('38.17492', '-122.2608', 'American Canyon', 'US', 'America/Los_Angeles')} successfully produced
+2026-10-23 23:05:43,672 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:43,672 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:43,673 | INFO | __main__ | delivery_report | At 23:05:43,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 27
+2026-10-23 23:05:43,673 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:43,673 | INFO | __main__ | delivery_report | At 23:05:43,               your message was delivered to topic => demo_topic,               partition => [0], offset = 27
+2026-10-23 23:05:44,674 | INFO | __main__ | <module> | {'index': 29, 'name': 'Amy Cervantes', 'phone_number': '(427)729-6011x424', 'occupation': 'Public librarian', 'country': 'Holy See (Vatican City State)', 'continent': ('26.18924', '-98.15529', 'San Juan', 'US', 'America/Chicago')} successfully produced
+2026-10-23 23:05:44,675 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:44,675 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:44,675 | INFO | __main__ | delivery_report | At 23:05:44,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 28
+2026-10-23 23:05:44,675 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:44,676 | INFO | __main__ | delivery_report | At 23:05:44,               your message was delivered to topic => demo_topic,               partition => [0], offset = 28
+2026-10-23 23:05:45,677 | INFO | __main__ | <module> | {'index': 30, 'name': 'Joel Soto', 'phone_number': '652.735.6572', 'occupation': 'Armed forces operational officer', 'country': 'Ecuador', 'continent': ('5.90702', '116.10146', 'Donggongon', 'MY', 'Asia/Kuching')} successfully produced
+2026-10-23 23:05:45,677 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:45,677 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:45,678 | INFO | __main__ | delivery_report | At 23:05:45,               your message was delivered to topic => demo_topic,               partition => [0], offset = 29
+2026-10-23 23:05:45,678 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:45,678 | INFO | __main__ | delivery_report | At 23:05:45,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 29
+2026-10-23 23:05:46,679 | INFO | __main__ | <module> | {'index': 31, 'name': 'Ian Willis', 'phone_number': '001-784-700-8487x63131', 'occupation': 'Media planner', 'country': 'Vietnam', 'continent': ('3.3285', '99.1625', 'Tebingtinggi', 'ID', 'Asia/Jakarta')} successfully produced
+2026-10-23 23:05:46,679 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:46,680 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:46,680 | INFO | __main__ | delivery_report | At 23:05:46,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 30
+2026-10-23 23:05:46,680 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:46,681 | INFO | __main__ | delivery_report | At 23:05:46,               your message was delivered to topic => demo_topic,               partition => [0], offset = 30
+2026-10-23 23:05:47,682 | INFO | __main__ | <module> | {'index': 32, 'name': 'Jenna Walker', 'phone_number': '+1-979-254-0426', 'occupation': 'Web designer', 'country': 'Malta', 'continent': ('-7.76667', '35.7', 'Iringa', 'TZ', 'Africa/Dar_es_Salaam')} successfully produced
+2026-10-23 23:05:47,682 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:47,683 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:47,683 | INFO | __main__ | delivery_report | At 23:05:47,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 31
+2026-10-23 23:05:47,683 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:47,683 | INFO | __main__ | delivery_report | At 23:05:47,               your message was delivered to topic => demo_topic,               partition => [0], offset = 31
+2026-10-23 23:05:48,686 | INFO | __main__ | <module> | {'index': 33, 'name': 'Chelsea Gonzalez', 'phone_number': '777.457.4992x230', 'occupation': 'Industrial buyer', 'country': 'Slovenia', 'continent': ('54.48147', '53.47103', 'Oktyabr‚Äôskiy', 'RU', 'Asia/Yekaterinburg')} successfully produced
+2026-10-23 23:05:48,686 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:48,686 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:48,686 | INFO | __main__ | delivery_report | At 23:05:48,               your message was delivered to topic => demo_topic,               partition => [0], offset = 32
+2026-10-23 23:05:48,687 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:48,687 | INFO | __main__ | delivery_report | At 23:05:48,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 32
+2026-10-23 23:05:49,688 | INFO | __main__ | <module> | {'index': 34, 'name': 'Eric Sharp', 'phone_number': '(291)981-8379', 'occupation': 'Scientist, research (maths)', 'country': 'Yemen', 'continent': ('41.41204', '2.18247', "el Camp de l'Arpa del Clot", 'ES', 'Europe/Madrid')} successfully produced
+2026-10-23 23:05:49,689 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:49,689 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:49,689 | INFO | __main__ | delivery_report | At 23:05:49,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 33
+2026-10-23 23:05:49,689 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:49,690 | INFO | __main__ | delivery_report | At 23:05:49,               your message was delivered to topic => demo_topic,               partition => [0], offset = 33
+2026-10-23 23:05:50,691 | INFO | __main__ | <module> | {'index': 35, 'name': 'Natalie Howard', 'phone_number': '8024722832', 'occupation': 'Dispensing optician', 'country': 'Costa Rica', 'continent': ('-23.85972', '35.34722', 'Maxixe', 'MZ', 'Africa/Maputo')} successfully produced
+2026-10-23 23:05:50,691 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:50,691 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:50,692 | INFO | __main__ | delivery_report | At 23:05:50,               your message was delivered to topic => demo_topic,               partition => [0], offset = 34
+2026-10-23 23:05:50,692 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:50,692 | INFO | __main__ | delivery_report | At 23:05:50,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 34
+2026-10-23 23:05:51,694 | INFO | __main__ | <module> | {'index': 36, 'name': 'Steven Hill', 'phone_number': '609-850-1027x14830', 'occupation': 'Medical technical officer', 'country': 'French Southern Territories', 'continent': ('50.26729', '-119.27337', 'Vernon', 'CA', 'America/Vancouver')} successfully produced
+2026-10-23 23:05:51,694 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:51,694 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:51,694 | INFO | __main__ | delivery_report | At 23:05:51,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 35
+2026-10-23 23:05:51,695 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:51,695 | INFO | __main__ | delivery_report | At 23:05:51,               your message was delivered to topic => demo_topic,               partition => [0], offset = 35
+2026-10-23 23:05:52,697 | INFO | __main__ | <module> | {'index': 37, 'name': 'Jonathan King PhD', 'phone_number': '001-764-271-3505', 'occupation': 'Therapist, nutritional', 'country': 'Belarus', 'continent': ('29.65163', '-82.32483', 'Gainesville', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:05:52,698 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:52,698 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:52,698 | INFO | __main__ | delivery_report | At 23:05:52,               your message was delivered to topic => demo_topic,               partition => [0], offset = 36
+2026-10-23 23:05:52,698 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:52,698 | INFO | __main__ | delivery_report | At 23:05:52,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 36
+2026-10-23 23:05:53,699 | INFO | __main__ | <module> | {'index': 38, 'name': 'Julie Hines', 'phone_number': '001-952-301-5569x530', 'occupation': 'Corporate treasurer', 'country': 'Zimbabwe', 'continent': ('-10.91111', '-37.07167', 'Aracaju', 'BR', 'America/Maceio')} successfully produced
+2026-10-23 23:05:53,700 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:53,700 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:53,701 | INFO | __main__ | delivery_report | At 23:05:53,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 37
+2026-10-23 23:05:53,701 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:53,701 | INFO | __main__ | delivery_report | At 23:05:53,               your message was delivered to topic => demo_topic,               partition => [0], offset = 37
+2026-10-23 23:05:54,704 | INFO | __main__ | <module> | {'index': 39, 'name': 'Debra Richardson', 'phone_number': '(289)742-1013', 'occupation': 'Psychologist, forensic', 'country': 'Grenada', 'continent': ('35', '136.51667', 'Komono', 'JP', 'Asia/Tokyo')} successfully produced
+2026-10-23 23:05:54,704 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:54,704 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:54,704 | INFO | __main__ | delivery_report | At 23:05:54,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 38
+2026-10-23 23:05:54,705 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:54,705 | INFO | __main__ | delivery_report | At 23:05:54,               your message was delivered to topic => demo_topic,               partition => [0], offset = 38
+2026-10-23 23:05:55,706 | INFO | __main__ | <module> | {'index': 40, 'name': 'Rose Hansen', 'phone_number': '(633)588-5000', 'occupation': 'Actuary', 'country': 'Svalbard & Jan Mayen Islands', 'continent': ('10.10649', '76.35484', 'Alwaye', 'IN', 'Asia/Kolkata')} successfully produced
+2026-10-23 23:05:55,706 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:55,706 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:55,707 | INFO | __main__ | delivery_report | At 23:05:55,               your message was delivered to topic => demo_topic,               partition => [0], offset = 39
+2026-10-23 23:05:55,707 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:55,707 | INFO | __main__ | delivery_report | At 23:05:55,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 39
+2026-10-23 23:05:56,708 | INFO | __main__ | <module> | {'index': 41, 'name': 'Paula Patterson', 'phone_number': '(220)359-2416', 'occupation': 'Nurse, learning disability', 'country': 'Australia', 'continent': ('51.88333', '8.51667', 'Verl', 'DE', 'Europe/Berlin')} successfully produced
+2026-10-23 23:05:56,708 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:56,709 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:56,709 | INFO | __main__ | delivery_report | At 23:05:56,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 40
+2026-10-23 23:05:56,709 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:56,709 | INFO | __main__ | delivery_report | At 23:05:56,               your message was delivered to topic => demo_topic,               partition => [0], offset = 40
+2026-10-23 23:05:57,710 | INFO | __main__ | <module> | {'index': 42, 'name': 'Ronald Trevino', 'phone_number': '+1-524-297-6758x3672', 'occupation': 'Engineer, agricultural', 'country': 'Guatemala', 'continent': ('61.72744', '17.10558', 'Hudiksvall', 'SE', 'Europe/Stockholm')} successfully produced
+2026-10-23 23:05:57,711 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:57,711 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:57,712 | INFO | __main__ | delivery_report | At 23:05:57,               your message was delivered to topic => demo_topic,               partition => [0], offset = 41
+2026-10-23 23:05:57,712 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:57,712 | INFO | __main__ | delivery_report | At 23:05:57,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 41
+2026-10-23 23:05:58,714 | INFO | __main__ | <module> | {'index': 43, 'name': 'Margaret Davis', 'phone_number': '(873)271-5916x746', 'occupation': 'Leisure centre manager', 'country': 'Bulgaria', 'continent': ('39.22493', '42.85693', 'Patnos', 'TR', 'Europe/Istanbul')} successfully produced
+2026-10-23 23:05:58,714 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:58,715 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:58,715 | INFO | __main__ | delivery_report | At 23:05:58,               your message was delivered to topic => demo_topic,               partition => [0], offset = 42
+2026-10-23 23:05:58,716 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:58,716 | INFO | __main__ | delivery_report | At 23:05:58,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 42
+2026-10-23 23:05:59,725 | INFO | __main__ | <module> | {'index': 44, 'name': 'Anthony Wall', 'phone_number': '(697)291-3709x11806', 'occupation': 'Therapist, horticultural', 'country': 'Angola', 'continent': ('-2.68333', '33', 'Usagara', 'TZ', 'Africa/Dar_es_Salaam')} successfully produced
+2026-10-23 23:05:59,726 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:05:59,726 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:59,726 | INFO | __main__ | delivery_report | At 23:05:59,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 43
+2026-10-23 23:05:59,726 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:05:59,727 | INFO | __main__ | delivery_report | At 23:05:59,               your message was delivered to topic => demo_topic,               partition => [0], offset = 43
+2026-10-23 23:06:00,737 | INFO | __main__ | <module> | {'index': 45, 'name': 'Rita Hahn', 'phone_number': '901-355-6484', 'occupation': 'Scientist, research (medical)', 'country': 'Lithuania', 'continent': ('43.91452', '-69.96533', 'Brunswick', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:06:00,738 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:00,738 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:00,738 | INFO | __main__ | delivery_report | At 23:06:00,               your message was delivered to topic => demo_topic,               partition => [0], offset = 44
+2026-10-23 23:06:00,739 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:00,739 | INFO | __main__ | delivery_report | At 23:06:00,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 44
+2026-10-23 23:06:01,740 | INFO | __main__ | <module> | {'index': 46, 'name': 'Ruth Lester', 'phone_number': '001-472-930-7154x0178', 'occupation': 'Environmental manager', 'country': 'Bahamas', 'continent': ('4.2475', '9.00472', 'Idenao', 'CM', 'Africa/Douala')} successfully produced
+2026-10-23 23:06:01,740 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:01,741 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:01,741 | INFO | __main__ | delivery_report | At 23:06:01,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 45
+2026-10-23 23:06:01,741 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:01,742 | INFO | __main__ | delivery_report | At 23:06:01,               your message was delivered to topic => demo_topic,               partition => [0], offset = 45
+2026-10-23 23:06:02,743 | INFO | __main__ | <module> | {'index': 47, 'name': 'Shelby Parks', 'phone_number': '3545633998', 'occupation': 'Futures trader', 'country': 'Egypt', 'continent': ('37.16911', '10.03478', 'El Alia', 'TN', 'Africa/Tunis')} successfully produced
+2026-10-23 23:06:02,744 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:02,744 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:02,744 | INFO | __main__ | delivery_report | At 23:06:02,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 46
+2026-10-23 23:06:02,745 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:02,745 | INFO | __main__ | delivery_report | At 23:06:02,               your message was delivered to topic => demo_topic,               partition => [0], offset = 46
+2026-10-23 23:06:03,747 | INFO | __main__ | <module> | {'index': 48, 'name': 'Scott Stanley', 'phone_number': '(753)888-1285', 'occupation': 'Environmental education officer', 'country': 'Timor-Leste', 'continent': ('35.82756', '137.95378', 'Ina', 'JP', 'Asia/Tokyo')} successfully produced
+2026-10-23 23:06:03,748 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:03,749 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:03,750 | INFO | __main__ | delivery_report | At 23:06:03,               your message was delivered to topic => demo_topic,               partition => [0], offset = 47
+2026-10-23 23:06:03,751 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:03,751 | INFO | __main__ | delivery_report | At 23:06:03,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 47
+2026-10-23 23:06:04,754 | INFO | __main__ | <module> | {'index': 49, 'name': 'Angela Adams', 'phone_number': '641.818.2360', 'occupation': 'Lexicographer', 'country': 'Monaco', 'continent': ('41.9001', '-71.08977', 'Taunton', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:06:04,754 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:04,755 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:04,755 | INFO | __main__ | delivery_report | At 23:06:04,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 48
+2026-10-23 23:06:04,755 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:04,756 | INFO | __main__ | delivery_report | At 23:06:04,               your message was delivered to topic => demo_topic,               partition => [0], offset = 48
+2026-10-23 23:06:05,757 | INFO | __main__ | <module> | {'index': 50, 'name': 'Steven Eaton', 'phone_number': '549-675-9424x323', 'occupation': 'Archaeologist', 'country': 'Barbados', 'continent': ('41.0051', '-73.78458', 'Scarsdale', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:06:05,757 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:05,757 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:05,758 | INFO | __main__ | delivery_report | At 23:06:05,               your message was delivered to topic => demo_topic,               partition => [0], offset = 49
+2026-10-23 23:06:05,758 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:05,758 | INFO | __main__ | delivery_report | At 23:06:05,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 49
+2026-10-23 23:06:06,760 | INFO | __main__ | <module> | {'index': 51, 'name': 'Johnny Leach', 'phone_number': '+1-525-822-5738x6006', 'occupation': 'Producer, radio', 'country': 'Guyana', 'continent': ('52.71083', '5.74861', 'Emmeloord', 'NL', 'Europe/Amsterdam')} successfully produced
+2026-10-23 23:06:06,761 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:06,762 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:06,762 | INFO | __main__ | delivery_report | At 23:06:06,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 50
+2026-10-23 23:06:06,763 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:06,763 | INFO | __main__ | delivery_report | At 23:06:06,               your message was delivered to topic => demo_topic,               partition => [0], offset = 50
+2026-10-23 23:06:07,766 | INFO | __main__ | <module> | {'index': 52, 'name': 'Mike Ray', 'phone_number': '475.660.4944x31320', 'occupation': 'Administrator, arts', 'country': 'Cocos (Keeling) Islands', 'continent': ('41.41204', '2.18247', "el Camp de l'Arpa del Clot", 'ES', 'Europe/Madrid')} successfully produced
+2026-10-23 23:06:07,767 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:07,768 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:07,769 | INFO | __main__ | delivery_report | At 23:06:07,               your message was delivered to topic => demo_topic,               partition => [0], offset = 51
+2026-10-23 23:06:07,770 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:07,771 | INFO | __main__ | delivery_report | At 23:06:07,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 51
+2026-10-23 23:06:08,774 | INFO | __main__ | <module> | {'index': 53, 'name': 'Tiffany Mcfarland', 'phone_number': '7662793646', 'occupation': 'Geophysical data processor', 'country': 'French Guiana', 'continent': ('15.45144', '78.14797', 'Betamcherla', 'IN', 'Asia/Kolkata')} successfully produced
+2026-10-23 23:06:08,775 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:08,775 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:08,776 | INFO | __main__ | delivery_report | At 23:06:08,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 52
+2026-10-23 23:06:08,777 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:08,778 | INFO | __main__ | delivery_report | At 23:06:08,               your message was delivered to topic => demo_topic,               partition => [0], offset = 52
+2026-10-23 23:06:09,780 | INFO | __main__ | <module> | {'index': 54, 'name': 'Paul Parker', 'phone_number': '2189240350', 'occupation': 'Engineer, manufacturing', 'country': 'Zimbabwe', 'continent': ('27.85', '112.9', 'Xiangtan', 'CN', 'Asia/Shanghai')} successfully produced
+2026-10-23 23:06:09,781 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:09,781 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:09,782 | INFO | __main__ | delivery_report | At 23:06:09,               your message was delivered to topic => demo_topic,               partition => [0], offset = 53
+2026-10-23 23:06:09,782 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:09,782 | INFO | __main__ | delivery_report | At 23:06:09,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 53
+2026-10-23 23:06:10,784 | INFO | __main__ | <module> | {'index': 55, 'name': 'Andrea Cooper', 'phone_number': '+1-331-362-0853x141', 'occupation': 'Actuary', 'country': 'Costa Rica', 'continent': ('42', '21.32778', 'Saraj', 'MK', 'Europe/Skopje')} successfully produced
+2026-10-23 23:06:10,784 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:10,784 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:10,784 | INFO | __main__ | delivery_report | At 23:06:10,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 54
+2026-10-23 23:06:10,785 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:10,785 | INFO | __main__ | delivery_report | At 23:06:10,               your message was delivered to topic => demo_topic,               partition => [0], offset = 54
+2026-10-23 23:06:11,786 | INFO | __main__ | <module> | {'index': 56, 'name': 'Stacy Chapman', 'phone_number': '346.940.1608x821', 'occupation': 'Prison officer', 'country': 'Hong Kong', 'continent': ('31.12406', '-97.90308', 'Copperas Cove', 'US', 'America/Chicago')} successfully produced
+2026-10-23 23:06:11,786 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:11,787 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:11,787 | INFO | __main__ | delivery_report | At 23:06:11,               your message was delivered to topic => demo_topic,               partition => [0], offset = 55
+2026-10-23 23:06:11,787 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:11,787 | INFO | __main__ | delivery_report | At 23:06:11,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 55
+2026-10-23 23:06:12,788 | INFO | __main__ | <module> | {'index': 57, 'name': 'Cynthia Hernandez', 'phone_number': '880-213-2771', 'occupation': 'Jewellery designer', 'country': 'French Guiana', 'continent': ('48.79325', '2.29275', 'Fontenay-aux-Roses', 'FR', 'Europe/Paris')} successfully produced
+2026-10-23 23:06:12,788 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:12,789 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:12,789 | INFO | __main__ | delivery_report | At 23:06:12,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 56
+2026-10-23 23:06:12,789 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:12,789 | INFO | __main__ | delivery_report | At 23:06:12,               your message was delivered to topic => demo_topic,               partition => [0], offset = 56
+2026-10-23 23:06:13,791 | INFO | __main__ | <module> | {'index': 58, 'name': 'Andrea Rojas', 'phone_number': '(848)653-1908', 'occupation': 'Buyer, industrial', 'country': 'Colombia', 'continent': ('30.76468', '74.12286', 'Kanganpur', 'PK', 'Asia/Karachi')} successfully produced
+2026-10-23 23:06:13,791 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:13,792 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:13,792 | INFO | __main__ | delivery_report | At 23:06:13,               your message was delivered to topic => demo_topic,               partition => [0], offset = 57
+2026-10-23 23:06:13,792 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:13,793 | INFO | __main__ | delivery_report | At 23:06:13,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 57
+2026-10-23 23:06:14,794 | INFO | __main__ | <module> | {'index': 59, 'name': 'Diana Oneill', 'phone_number': '(800)829-9885', 'occupation': 'Meteorologist', 'country': 'Cook Islands', 'continent': ('38.07789', '13.44275', 'Villabate', 'IT', 'Europe/Rome')} successfully produced
+2026-10-23 23:06:14,794 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:14,795 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:14,795 | INFO | __main__ | delivery_report | At 23:06:14,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 58
+2026-10-23 23:06:14,795 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:14,795 | INFO | __main__ | delivery_report | At 23:06:14,               your message was delivered to topic => demo_topic,               partition => [0], offset = 58
+2026-10-23 23:06:15,797 | INFO | __main__ | <module> | {'index': 60, 'name': 'Vanessa Neal', 'phone_number': '001-514-936-7886x916', 'occupation': 'Scientist, research (maths)', 'country': 'Chile', 'continent': ('-7.57897', '112.23109', 'Diwek', 'ID', 'Asia/Jakarta')} successfully produced
+2026-10-23 23:06:15,797 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:15,797 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:15,798 | INFO | __main__ | delivery_report | At 23:06:15,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 59
+2026-10-23 23:06:15,798 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:15,798 | INFO | __main__ | delivery_report | At 23:06:15,               your message was delivered to topic => demo_topic,               partition => [0], offset = 59
+2026-10-23 23:06:16,800 | INFO | __main__ | <module> | {'index': 61, 'name': 'Jared Chavez', 'phone_number': '(696)569-6937x3864', 'occupation': 'Aeronautical engineer', 'country': 'Niue', 'continent': ('18.00747', '-76.78319', 'New Kingston', 'JM', 'America/Jamaica')} successfully produced
+2026-10-23 23:06:16,800 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:16,801 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:16,802 | INFO | __main__ | delivery_report | At 23:06:16,               your message was delivered to topic => demo_topic,               partition => [0], offset = 60
+2026-10-23 23:06:16,803 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:16,803 | INFO | __main__ | delivery_report | At 23:06:16,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 60
+2026-10-23 23:06:17,806 | INFO | __main__ | <module> | {'index': 62, 'name': 'Jessica Powell', 'phone_number': '650-819-7868x109', 'occupation': 'Human resources officer', 'country': 'French Guiana', 'continent': ('43.1122', '12.38878', 'Perugia', 'IT', 'Europe/Rome')} successfully produced
+2026-10-23 23:06:17,807 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:17,807 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:17,808 | INFO | __main__ | delivery_report | At 23:06:17,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 61
+2026-10-23 23:06:17,808 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:17,808 | INFO | __main__ | delivery_report | At 23:06:17,               your message was delivered to topic => demo_topic,               partition => [0], offset = 61
+2026-10-23 23:06:18,809 | INFO | __main__ | <module> | {'index': 63, 'name': 'Shannon Pierce', 'phone_number': '+1-303-613-0062x007', 'occupation': 'Field seismologist', 'country': 'Nicaragua', 'continent': ('53.30972', '83.62389', 'Novosilikatnyy', 'RU', 'Asia/Barnaul')} successfully produced
+2026-10-23 23:06:18,810 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:18,810 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:18,810 | INFO | __main__ | delivery_report | At 23:06:18,               your message was delivered to topic => demo_topic,               partition => [0], offset = 62
+2026-10-23 23:06:18,811 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:18,811 | INFO | __main__ | delivery_report | At 23:06:18,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 62
+2026-10-23 23:06:19,812 | INFO | __main__ | <module> | {'index': 64, 'name': 'Philip Adams', 'phone_number': '582.954.2709x4866', 'occupation': 'Actor', 'country': 'Yemen', 'continent': ('41.27194', '123.17306', 'Liaoyang', 'CN', 'Asia/Shanghai')} successfully produced
+2026-10-23 23:06:19,812 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:19,812 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:19,813 | INFO | __main__ | delivery_report | At 23:06:19,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 63
+2026-10-23 23:06:19,813 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:19,813 | INFO | __main__ | delivery_report | At 23:06:19,               your message was delivered to topic => demo_topic,               partition => [0], offset = 63
+2026-10-23 23:06:20,814 | INFO | __main__ | <module> | {'index': 65, 'name': 'Patrick Villa DDS', 'phone_number': '274-634-1929x9018', 'occupation': 'Bonds trader', 'country': 'Thailand', 'continent': ('14.64056', '104.64992', 'Kantharalak', 'TH', 'Asia/Bangkok')} successfully produced
+2026-10-23 23:06:20,815 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:20,815 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:20,815 | INFO | __main__ | delivery_report | At 23:06:20,               your message was delivered to topic => demo_topic,               partition => [0], offset = 64
+2026-10-23 23:06:20,815 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:20,816 | INFO | __main__ | delivery_report | At 23:06:20,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 64
+2026-10-23 23:06:21,817 | INFO | __main__ | <module> | {'index': 66, 'name': 'Alison Page', 'phone_number': '001-869-758-4464', 'occupation': 'Chiropodist', 'country': 'Guadeloupe', 'continent': ('36.46917', '10.78222', 'Beni Khiar', 'TN', 'Africa/Tunis')} successfully produced
+2026-10-23 23:06:21,817 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:21,817 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:21,818 | INFO | __main__ | delivery_report | At 23:06:21,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 65
+2026-10-23 23:06:21,818 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:21,818 | INFO | __main__ | delivery_report | At 23:06:21,               your message was delivered to topic => demo_topic,               partition => [0], offset = 65
+2026-10-23 23:06:22,819 | INFO | __main__ | <module> | {'index': 67, 'name': 'Nichole Thomas', 'phone_number': '+1-948-952-0368', 'occupation': 'Toxicologist', 'country': 'Western Sahara', 'continent': ('39.59611', '27.02444', 'Edremit', 'TR', 'Europe/Istanbul')} successfully produced
+2026-10-23 23:06:22,819 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:22,820 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:22,820 | INFO | __main__ | delivery_report | At 23:06:22,               your message was delivered to topic => demo_topic,               partition => [0], offset = 66
+2026-10-23 23:06:22,820 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:22,820 | INFO | __main__ | delivery_report | At 23:06:22,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 66
+2026-10-23 23:06:23,821 | INFO | __main__ | <module> | {'index': 68, 'name': 'Sara Thompson', 'phone_number': '(941)214-5432', 'occupation': 'IT technical support officer', 'country': 'Gambia', 'continent': ('14.64056', '104.64992', 'Kantharalak', 'TH', 'Asia/Bangkok')} successfully produced
+2026-10-23 23:06:23,822 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:23,822 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:23,822 | INFO | __main__ | delivery_report | At 23:06:23,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 67
+2026-10-23 23:06:23,823 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:23,823 | INFO | __main__ | delivery_report | At 23:06:23,               your message was delivered to topic => demo_topic,               partition => [0], offset = 67
+2026-10-23 23:06:24,824 | INFO | __main__ | <module> | {'index': 69, 'name': 'Steven Oliver', 'phone_number': '313.846.3060x5109', 'occupation': 'Occupational therapist', 'country': 'Montenegro', 'continent': ('30.24706', '115.04814', 'Huangshi', 'CN', 'Asia/Shanghai')} successfully produced
+2026-10-23 23:06:24,824 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:24,824 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:24,825 | INFO | __main__ | delivery_report | At 23:06:24,               your message was delivered to topic => demo_topic,               partition => [0], offset = 68
+2026-10-23 23:06:24,825 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:24,825 | INFO | __main__ | delivery_report | At 23:06:24,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 68
+2026-10-23 23:06:25,826 | INFO | __main__ | <module> | {'index': 70, 'name': 'Christopher Preston', 'phone_number': '+1-659-634-9544x995', 'occupation': 'Therapist, drama', 'country': 'Peru', 'continent': ('45.53929', '-122.38731', 'Troutdale', 'US', 'America/Los_Angeles')} successfully produced
+2026-10-23 23:06:25,827 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:25,827 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:25,827 | INFO | __main__ | delivery_report | At 23:06:25,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 69
+2026-10-23 23:06:25,828 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:25,828 | INFO | __main__ | delivery_report | At 23:06:25,               your message was delivered to topic => demo_topic,               partition => [0], offset = 69
+2026-10-23 23:06:26,829 | INFO | __main__ | <module> | {'index': 71, 'name': 'Chris Conner', 'phone_number': '590.230.4497', 'occupation': 'Pilot, airline', 'country': 'Cocos (Keeling) Islands', 'continent': ('58.63667', '59.80222', 'Lesnoy', 'RU', 'Asia/Yekaterinburg')} successfully produced
+2026-10-23 23:06:26,829 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:26,830 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:26,830 | INFO | __main__ | delivery_report | At 23:06:26,               your message was delivered to topic => demo_topic,               partition => [0], offset = 70
+2026-10-23 23:06:26,830 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:26,830 | INFO | __main__ | delivery_report | At 23:06:26,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 70
+2026-10-23 23:06:27,832 | INFO | __main__ | <module> | {'index': 72, 'name': 'Joseph Cox', 'phone_number': '(561)930-5533x110', 'occupation': 'Mental health nurse', 'country': 'Guatemala', 'continent': ('37.65639', '126.835', 'Goyang-si', 'KR', 'Asia/Seoul')} successfully produced
+2026-10-23 23:06:27,832 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:27,832 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:27,832 | INFO | __main__ | delivery_report | At 23:06:27,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 71
+2026-10-23 23:06:27,832 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:27,833 | INFO | __main__ | delivery_report | At 23:06:27,               your message was delivered to topic => demo_topic,               partition => [0], offset = 71
+2026-10-23 23:06:28,834 | INFO | __main__ | <module> | {'index': 73, 'name': 'Noah Smith', 'phone_number': '+1-265-583-0051', 'occupation': 'Textile designer', 'country': 'Mauritius', 'continent': ('3.8801', '-77.03116', 'Buenaventura', 'CO', 'America/Bogota')} successfully produced
+2026-10-23 23:06:28,834 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:28,834 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:28,835 | INFO | __main__ | delivery_report | At 23:06:28,               your message was delivered to topic => demo_topic,               partition => [0], offset = 72
+2026-10-23 23:06:28,835 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:28,835 | INFO | __main__ | delivery_report | At 23:06:28,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 72
+2026-10-23 23:06:29,836 | INFO | __main__ | <module> | {'index': 74, 'name': 'Kenneth Snyder', 'phone_number': '630.954.8513x69824', 'occupation': 'Proofreader', 'country': 'Moldova', 'continent': ('35.815', '139.6853', 'Shimotoda', 'JP', 'Asia/Tokyo')} successfully produced
+2026-10-23 23:06:29,836 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:29,837 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:29,837 | INFO | __main__ | delivery_report | At 23:06:29,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 73
+2026-10-23 23:06:29,837 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:29,838 | INFO | __main__ | delivery_report | At 23:06:29,               your message was delivered to topic => demo_topic,               partition => [0], offset = 73
+2026-10-23 23:06:30,840 | INFO | __main__ | <module> | {'index': 75, 'name': 'Carolyn Owens', 'phone_number': '+1-684-972-5591x426', 'occupation': 'Building surveyor', 'country': 'Bosnia and Herzegovina', 'continent': ('48.15659', '28.28489', 'Soroca', 'MD', 'Europe/Chisinau')} successfully produced
+2026-10-23 23:06:30,840 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:30,840 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:30,841 | INFO | __main__ | delivery_report | At 23:06:30,               your message was delivered to topic => demo_topic,               partition => [0], offset = 74
+2026-10-23 23:06:30,841 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:30,841 | INFO | __main__ | delivery_report | At 23:06:30,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 74
+2026-10-23 23:06:31,842 | INFO | __main__ | <module> | {'index': 76, 'name': 'Eric Reese', 'phone_number': '+1-329-729-0206x44134', 'occupation': 'Programmer, applications', 'country': 'Mauritania', 'continent': ('60.02427', '30.28491', 'Kolomyagi', 'RU', 'Europe/Moscow')} successfully produced
+2026-10-23 23:06:31,843 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:31,843 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:31,843 | INFO | __main__ | delivery_report | At 23:06:31,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 75
+2026-10-23 23:06:31,844 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:31,844 | INFO | __main__ | delivery_report | At 23:06:31,               your message was delivered to topic => demo_topic,               partition => [0], offset = 75
+2026-10-23 23:06:32,845 | INFO | __main__ | <module> | {'index': 77, 'name': 'Christopher Gray', 'phone_number': '560.776.8493', 'occupation': 'Building control surveyor', 'country': 'Turkmenistan', 'continent': ('46.09273', '-88.64235', 'Iron River', 'US', 'America/Menominee')} successfully produced
+2026-10-23 23:06:32,846 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:32,846 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:32,847 | INFO | __main__ | delivery_report | At 23:06:32,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 76
+2026-10-23 23:06:32,847 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:32,847 | INFO | __main__ | delivery_report | At 23:06:32,               your message was delivered to topic => demo_topic,               partition => [0], offset = 76
+2026-10-23 23:06:33,849 | INFO | __main__ | <module> | {'index': 78, 'name': 'Gregory Hill', 'phone_number': '862.774.8521', 'occupation': 'Higher education lecturer', 'country': 'Canada', 'continent': ('42.64031', '125.51176', 'Dongfeng', 'CN', 'Asia/Shanghai')} successfully produced
+2026-10-23 23:06:33,849 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:33,849 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:33,850 | INFO | __main__ | delivery_report | At 23:06:33,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 77
+2026-10-23 23:06:33,850 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:33,850 | INFO | __main__ | delivery_report | At 23:06:33,               your message was delivered to topic => demo_topic,               partition => [0], offset = 77
+2026-10-23 23:06:34,851 | INFO | __main__ | <module> | {'index': 79, 'name': 'Brad Hudson', 'phone_number': '233.704.3804x694', 'occupation': 'Site engineer', 'country': 'Martinique', 'continent': ('42.35843', '-71.05977', 'Boston', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:06:34,852 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:34,852 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:34,852 | INFO | __main__ | delivery_report | At 23:06:34,               your message was delivered to topic => demo_topic,               partition => [0], offset = 78
+2026-10-23 23:06:34,852 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:34,853 | INFO | __main__ | delivery_report | At 23:06:34,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 78
+2026-10-23 23:06:35,854 | INFO | __main__ | <module> | {'index': 80, 'name': 'Julie Simpson', 'phone_number': '001-523-486-9469x316', 'occupation': 'Diplomatic Services operational officer', 'country': 'Cape Verde', 'continent': ('41.47892', '-87.45476', 'Schererville', 'US', 'America/Chicago')} successfully produced
+2026-10-23 23:06:35,854 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:35,855 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:35,855 | INFO | __main__ | delivery_report | At 23:06:35,               your message was delivered to topic => demo_topic,               partition => [0], offset = 79
+2026-10-23 23:06:35,855 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:35,855 | INFO | __main__ | delivery_report | At 23:06:35,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 79
+2026-10-23 23:06:36,856 | INFO | __main__ | <module> | {'index': 81, 'name': 'Christina Jones', 'phone_number': '513.624.3692x71002', 'occupation': 'Electronics engineer', 'country': 'Cook Islands', 'continent': ('34.21639', '-119.0376', 'Camarillo', 'US', 'America/Los_Angeles')} successfully produced
+2026-10-23 23:06:36,857 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:36,857 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:36,857 | INFO | __main__ | delivery_report | At 23:06:36,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 80
+2026-10-23 23:06:36,858 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:36,858 | INFO | __main__ | delivery_report | At 23:06:36,               your message was delivered to topic => demo_topic,               partition => [0], offset = 80
+2026-10-23 23:06:37,859 | INFO | __main__ | <module> | {'index': 82, 'name': 'Kevin Harris III', 'phone_number': '001-292-262-7341x173', 'occupation': 'Jewellery designer', 'country': 'Saudi Arabia', 'continent': ('-23.85972', '35.34722', 'Maxixe', 'MZ', 'Africa/Maputo')} successfully produced
+2026-10-23 23:06:37,859 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:37,860 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:37,860 | INFO | __main__ | delivery_report | At 23:06:37,               your message was delivered to topic => demo_topic,               partition => [0], offset = 81
+2026-10-23 23:06:37,860 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:37,860 | INFO | __main__ | delivery_report | At 23:06:37,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 81
+2026-10-23 23:06:38,861 | INFO | __main__ | <module> | {'index': 83, 'name': 'Stephen Garrett', 'phone_number': '(708)728-6251x9741', 'occupation': 'Administrator, sports', 'country': 'United States Virgin Islands', 'continent': ('28.88162', '120.03308', 'Guli', 'CN', 'Asia/Shanghai')} successfully produced
+2026-10-23 23:06:38,862 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:38,863 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:38,863 | INFO | __main__ | delivery_report | At 23:06:38,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 82
+2026-10-23 23:06:38,864 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:38,865 | INFO | __main__ | delivery_report | At 23:06:38,               your message was delivered to topic => demo_topic,               partition => [0], offset = 82
+2026-10-23 23:06:39,867 | INFO | __main__ | <module> | {'index': 84, 'name': 'Jeremy House', 'phone_number': '001-328-287-1415x38261', 'occupation': 'Runner, broadcasting/film/video', 'country': 'Sweden', 'continent': ('33.45122', '-86.99666', 'Hueytown', 'US', 'America/Chicago')} successfully produced
+2026-10-23 23:06:39,868 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:39,868 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:39,868 | INFO | __main__ | delivery_report | At 23:06:39,               your message was delivered to topic => demo_topic,               partition => [0], offset = 83
+2026-10-23 23:06:39,869 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:39,869 | INFO | __main__ | delivery_report | At 23:06:39,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 83
+2026-10-23 23:06:40,870 | INFO | __main__ | <module> | {'index': 85, 'name': 'Brent Underwood', 'phone_number': '491-878-1891x9053', 'occupation': 'Insurance risk surveyor', 'country': 'Malaysia', 'continent': ('60.97944', '76.92421', 'Izluchinsk', 'RU', 'Asia/Yekaterinburg')} successfully produced
+2026-10-23 23:06:40,870 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:40,871 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:40,871 | INFO | __main__ | delivery_report | At 23:06:40,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 84
+2026-10-23 23:06:40,871 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:40,871 | INFO | __main__ | delivery_report | At 23:06:40,               your message was delivered to topic => demo_topic,               partition => [0], offset = 84
+2026-10-23 23:06:41,872 | INFO | __main__ | <module> | {'index': 86, 'name': 'Joshua Wright', 'phone_number': '001-545-877-6335x725', 'occupation': 'Civil engineer, consulting', 'country': 'Guernsey', 'continent': ('-17.73648', '168.31366', 'Port-Vila', 'VU', 'Pacific/Efate')} successfully produced
+2026-10-23 23:06:41,873 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:41,873 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:41,873 | INFO | __main__ | delivery_report | At 23:06:41,               your message was delivered to topic => demo_topic,               partition => [0], offset = 85
+2026-10-23 23:06:41,874 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:41,874 | INFO | __main__ | delivery_report | At 23:06:41,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 85
+2026-10-23 23:06:42,875 | INFO | __main__ | <module> | {'index': 87, 'name': 'Nicholas Bean', 'phone_number': '(696)846-9012', 'occupation': 'Sub', 'country': 'Greece', 'continent': ('-33.59217', '-70.6996', 'San Bernardo', 'CL', 'America/Santiago')} successfully produced
+2026-10-23 23:06:42,876 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:42,876 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:42,876 | INFO | __main__ | delivery_report | At 23:06:42,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 86
+2026-10-23 23:06:42,876 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:42,877 | INFO | __main__ | delivery_report | At 23:06:42,               your message was delivered to topic => demo_topic,               partition => [0], offset = 86
+2026-10-23 23:06:43,878 | INFO | __main__ | <module> | {'index': 88, 'name': 'Kimberly Miller', 'phone_number': '(796)325-3081x6821', 'occupation': 'Technical brewer', 'country': 'Chile', 'continent': ('40.42386', '-3.53261', 'San Fernando de Henares', 'ES', 'Europe/Madrid')} successfully produced
+2026-10-23 23:06:43,880 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:43,881 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:43,881 | INFO | __main__ | delivery_report | At 23:06:43,               your message was delivered to topic => demo_topic,               partition => [0], offset = 87
+2026-10-23 23:06:43,882 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:43,883 | INFO | __main__ | delivery_report | At 23:06:43,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 87
+2026-10-23 23:06:44,891 | INFO | __main__ | <module> | {'index': 89, 'name': 'Jose Carpenter', 'phone_number': '+1-598-358-0147x96397', 'occupation': 'Comptroller', 'country': 'Gambia', 'continent': ('41.27194', '123.17306', 'Liaoyang', 'CN', 'Asia/Shanghai')} successfully produced
+2026-10-23 23:06:44,892 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:44,893 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:44,893 | INFO | __main__ | delivery_report | At 23:06:44,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 88
+2026-10-23 23:06:44,894 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:44,895 | INFO | __main__ | delivery_report | At 23:06:44,               your message was delivered to topic => demo_topic,               partition => [0], offset = 88
+2026-10-23 23:06:45,898 | INFO | __main__ | <module> | {'index': 90, 'name': 'Erica Vargas', 'phone_number': '+1-901-424-7134x4493', 'occupation': 'Engineer, structural', 'country': 'Belgium', 'continent': ('47.76232', '-122.2054', 'Bothell', 'US', 'America/Los_Angeles')} successfully produced
+2026-10-23 23:06:45,898 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:45,898 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:45,899 | INFO | __main__ | delivery_report | At 23:06:45,               your message was delivered to topic => demo_topic,               partition => [0], offset = 89
+2026-10-23 23:06:45,899 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:45,900 | INFO | __main__ | delivery_report | At 23:06:45,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 89
+2026-10-23 23:06:46,902 | INFO | __main__ | <module> | {'index': 91, 'name': 'William Williams', 'phone_number': '604-782-8969x3157', 'occupation': 'Financial manager', 'country': 'Chad', 'continent': ('42.58342', '-71.8023', 'Fitchburg', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:06:46,903 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:46,904 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:46,905 | INFO | __main__ | delivery_report | At 23:06:46,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 90
+2026-10-23 23:06:46,905 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:46,906 | INFO | __main__ | delivery_report | At 23:06:46,               your message was delivered to topic => demo_topic,               partition => [0], offset = 90
+2026-10-23 23:06:47,909 | INFO | __main__ | <module> | {'index': 92, 'name': 'Kevin Rogers', 'phone_number': '+1-820-559-5354x372', 'occupation': 'Cabin crew', 'country': 'Lebanon', 'continent': ('50.75932', '25.34244', 'Lutsk', 'UA', 'Europe/Kyiv')} successfully produced
+2026-10-23 23:06:47,910 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:47,911 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:47,911 | INFO | __main__ | delivery_report | At 23:06:47,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 91
+2026-10-23 23:06:47,912 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:47,912 | INFO | __main__ | delivery_report | At 23:06:47,               your message was delivered to topic => demo_topic,               partition => [0], offset = 91
+2026-10-23 23:06:48,914 | INFO | __main__ | <module> | {'index': 93, 'name': 'Tara Cruz', 'phone_number': '(257)593-3570', 'occupation': 'Health promotion specialist', 'country': 'Turkey', 'continent': ('37.51803', '15.00913', 'Misterbianco', 'IT', 'Europe/Rome')} successfully produced
+2026-10-23 23:06:48,914 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:48,915 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:48,915 | INFO | __main__ | delivery_report | At 23:06:48,               your message was delivered to topic => demo_topic,               partition => [0], offset = 92
+2026-10-23 23:06:48,915 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:48,916 | INFO | __main__ | delivery_report | At 23:06:48,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 92
+2026-10-23 23:06:49,917 | INFO | __main__ | <module> | {'index': 94, 'name': 'Daniel Bryan', 'phone_number': '977.714.7702', 'occupation': 'Counsellor', 'country': 'Vanuatu', 'continent': ('44.97639', '19.61222', 'Sremska Mitrovica', 'RS', 'Europe/Belgrade')} successfully produced
+2026-10-23 23:06:49,917 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:49,917 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:49,918 | INFO | __main__ | delivery_report | At 23:06:49,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 93
+2026-10-23 23:06:49,918 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:49,919 | INFO | __main__ | delivery_report | At 23:06:49,               your message was delivered to topic => demo_topic,               partition => [0], offset = 93
+2026-10-23 23:06:50,920 | INFO | __main__ | <module> | {'index': 95, 'name': 'Erica Fischer', 'phone_number': '951.570.8817x9853', 'occupation': 'Learning mentor', 'country': 'Niger', 'continent': ('38.13708', '41.00817', 'Silvan', 'TR', 'Europe/Istanbul')} successfully produced
+2026-10-23 23:06:50,921 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:50,921 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:50,921 | INFO | __main__ | delivery_report | At 23:06:50,               your message was delivered to topic => demo_topic,               partition => [0], offset = 94
+2026-10-23 23:06:50,922 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:50,922 | INFO | __main__ | delivery_report | At 23:06:50,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 94
+2026-10-23 23:06:51,923 | INFO | __main__ | <module> | {'index': 96, 'name': 'Brandi Bishop', 'phone_number': '595.269.7778x7730', 'occupation': 'Lobbyist', 'country': 'Libyan Arab Jamahiriya', 'continent': ('-15.21194', '-75.11028', 'Minas de Marcona', 'PE', 'America/Lima')} successfully produced
+2026-10-23 23:06:51,924 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:51,925 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:51,925 | INFO | __main__ | delivery_report | At 23:06:51,               your message was delivered to topic => demo_topic,               partition => [0], offset = 95
+2026-10-23 23:06:51,926 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:51,926 | INFO | __main__ | delivery_report | At 23:06:51,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 95
+2026-10-23 23:06:52,929 | INFO | __main__ | <module> | {'index': 97, 'name': 'Larry Simmons', 'phone_number': '672.385.5796', 'occupation': 'Environmental education officer', 'country': 'Denmark', 'continent': ('3.02013', '30.91105', 'Arua', 'UG', 'Africa/Kampala')} successfully produced
+2026-10-23 23:06:52,930 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:52,930 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:52,930 | INFO | __main__ | delivery_report | At 23:06:52,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 96
+2026-10-23 23:06:52,931 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:52,931 | INFO | __main__ | delivery_report | At 23:06:52,               your message was delivered to topic => demo_topic,               partition => [0], offset = 96
+2026-10-23 23:06:53,932 | INFO | __main__ | <module> | {'index': 98, 'name': 'Robert Melendez', 'phone_number': '914.217.3443', 'occupation': 'Quality manager', 'country': 'Ghana', 'continent': ('41.55815', '-73.0515', 'Waterbury', 'US', 'America/New_York')} successfully produced
+2026-10-23 23:06:53,932 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:53,933 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:53,933 | INFO | __main__ | delivery_report | At 23:06:53,               your message was delivered to topic => demo_topic,               partition => [0], offset = 97
+2026-10-23 23:06:53,933 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:53,933 | INFO | __main__ | delivery_report | At 23:06:53,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 97
+2026-10-23 23:06:54,935 | INFO | __main__ | <module> | {'index': 99, 'name': 'Jerry Sanchez', 'phone_number': '(873)488-2171', 'occupation': 'Electrical engineer', 'country': 'Zimbabwe', 'continent': ('52.26083', '7.00417', 'Losser', 'NL', 'Europe/Amsterdam')} successfully produced
+2026-10-23 23:06:54,935 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:54,935 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:54,936 | INFO | __main__ | delivery_report | At 23:06:54,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 98
+2026-10-23 23:06:54,936 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:54,936 | INFO | __main__ | delivery_report | At 23:06:54,               your message was delivered to topic => demo_topic,               partition => [0], offset = 98
+2026-10-23 23:06:55,937 | INFO | __main__ | <module> | {'index': 100, 'name': 'Meredith Baker', 'phone_number': '631-942-5697', 'occupation': 'Petroleum engineer', 'country': 'Suriname', 'continent': ('34.75856', '136.13108', 'Ueno-ebisumachi', 'JP', 'Asia/Tokyo')} successfully produced
+2026-10-23 23:06:55,938 | INFO | __main__ | <module> | event serialised
+2026-10-23 23:06:55,938 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:55,938 | INFO | __main__ | delivery_report | At 23:06:55,               your message was delivered to topic => demo_topic,               partition => [0], offset = 99
+2026-10-23 23:06:55,938 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:55,939 | INFO | __main__ | delivery_report | At 23:06:55,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 99
+2026-10-23 23:06:55,939 | INFO | __main__ | <module> | Flushing remaining messages...
+2026-10-23 23:06:55,942 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:55,942 | INFO | __main__ | delivery_report | At 23:06:55,               your message was delivered to topic => demo_topic2,               partition => [0], offset = 100
+2026-10-23 23:06:55,944 | INFO | __main__ | delivery_report | Delivery report called
+2026-10-23 23:06:55,944 | INFO | __main__ | delivery_report | At 23:06:55,               your message was delivered to topic => demo_topic,               partition => [0], offset = 100
+2026-10-23 23:06:55,944 | INFO | __main__ | <module> | Producer shutdown complete
+2026-10-23 23:07:36,212 | INFO | __main__ | <module> | Consumer started.
+2026-10-23 23:07:36,421 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=0
+2026-10-23 23:07:36,528 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=1
+2026-10-23 23:07:36,577 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=2
+2026-10-23 23:07:36,693 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=3
+2026-10-23 23:07:36,767 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=4
+2026-10-23 23:07:36,858 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=5
+2026-10-23 23:07:36,931 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=6
+2026-10-23 23:07:36,992 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=7
+2026-10-23 23:07:37,048 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=8
+2026-10-23 23:07:37,155 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=9
+2026-10-23 23:07:37,204 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=10
+2026-10-23 23:07:37,259 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=11
+2026-10-23 23:07:37,318 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=12
+2026-10-23 23:07:37,371 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=13
+2026-10-23 23:07:37,419 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=14
+2026-10-23 23:07:37,468 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=15
+2026-10-23 23:07:37,518 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=16
+2026-10-23 23:07:37,567 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=17
+2026-10-23 23:07:37,680 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=18
+2026-10-23 23:07:37,732 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=19
+2026-10-23 23:07:37,781 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=20
+2026-10-23 23:07:37,837 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=21
+2026-10-23 23:07:37,903 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=22
+2026-10-23 23:07:37,930 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=23
+2026-10-23 23:07:37,980 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=24
+2026-10-23 23:07:38,029 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=25
+2026-10-23 23:07:38,079 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=26
+2026-10-23 23:07:38,194 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=27
+2026-10-23 23:07:38,260 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=28
+2026-10-23 23:07:38,309 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=29
+2026-10-23 23:07:38,392 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=30
+2026-10-23 23:07:38,442 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=31
+2026-10-23 23:07:38,490 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=32
+2026-10-23 23:07:38,540 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=33
+2026-10-23 23:07:38,647 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=34
+2026-10-23 23:07:38,725 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=35
+2026-10-23 23:07:38,804 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=36
+2026-10-23 23:07:38,840 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=37
+2026-10-23 23:07:38,888 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=38
+2026-10-23 23:07:38,937 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=39
+2026-10-23 23:07:38,987 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=40
+2026-10-23 23:07:39,037 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=41
+2026-10-23 23:07:39,152 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=42
+2026-10-23 23:07:39,204 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=43
+2026-10-23 23:07:39,263 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=44
+2026-10-23 23:07:39,322 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=45
+2026-10-23 23:07:39,373 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=46
+2026-10-23 23:07:39,422 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=47
+2026-10-23 23:07:39,472 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=48
+2026-10-23 23:07:39,521 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=49
+2026-10-23 23:07:39,571 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=50
+2026-10-23 23:07:39,685 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=51
+2026-10-23 23:07:39,744 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=52
+2026-10-23 23:07:39,793 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=53
+2026-10-23 23:07:39,842 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=54
+2026-10-23 23:07:39,891 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=55
+2026-10-23 23:07:39,941 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=56
+2026-10-23 23:07:39,995 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=57
+2026-10-23 23:07:40,040 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=58
+2026-10-23 23:07:40,156 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=59
+2026-10-23 23:07:40,206 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=60
+2026-10-23 23:07:40,340 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=61
+2026-10-23 23:07:40,412 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=62
+2026-10-23 23:07:40,529 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=63
+2026-10-23 23:07:40,620 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=64
+2026-10-23 23:07:40,707 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=65
+2026-10-23 23:07:40,790 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=66
+2026-10-23 23:07:40,847 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=67
+2026-10-23 23:07:40,918 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=68
+2026-10-23 23:07:40,989 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=69
+2026-10-23 23:07:41,038 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=70
+2026-10-23 23:07:41,120 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=71
+2026-10-23 23:07:41,203 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=72
+2026-10-23 23:07:41,256 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=73
+2026-10-23 23:07:41,315 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=74
+2026-10-23 23:07:41,371 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=75
+2026-10-23 23:07:41,408 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=76
+2026-10-23 23:07:41,459 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=77
+2026-10-23 23:07:41,508 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=78
+2026-10-23 23:07:41,558 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=79
+2026-10-23 23:07:41,673 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=80
+2026-10-23 23:07:41,722 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=81
+2026-10-23 23:07:41,772 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=82
+2026-10-23 23:07:41,821 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=83
+2026-10-23 23:07:41,871 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=84
+2026-10-23 23:07:41,920 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=85
+2026-10-23 23:07:41,969 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=86
+2026-10-23 23:07:42,019 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=87
+2026-10-23 23:07:42,069 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=88
+2026-10-23 23:07:42,191 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=89
+2026-10-23 23:07:42,246 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=90
+2026-10-23 23:07:42,304 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=91
+2026-10-23 23:07:42,363 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=92
+2026-10-23 23:07:42,414 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=93
+2026-10-23 23:07:42,464 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=94
+2026-10-23 23:07:42,506 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=95
+2026-10-23 23:07:42,555 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=96
+2026-10-23 23:07:42,675 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=97
+2026-10-23 23:07:42,743 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=98
+2026-10-23 23:07:42,778 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=99
+2026-10-23 23:07:42,869 | INFO | __main__ | <module> | Stored event: topic=demo_topic partition=0 offset=100
+2026-10-23 23:26:41,810 | INFO | __main__ | <module> | Shutdown requested.
+2026-10-23 23:26:41,828 | INFO | __main__ | <module> | Consumer and database connection closed.
+2026-10-26 17:43:51,774 | INFO | __main__ | <module> | Starting producer with config: {'bootstrap.servers': 'localhost:9092', 'client.id': 'producer-with-key', 'acks': 'all', 'compression.type': 'none', 'retry.backoff.ms': 1000, 'retry.backoff.max.ms': 5000, 'message.timeout.ms': 10000, 'linger.ms': 100, 'batch.num.messages': 1000}
+2026-10-26 17:43:52,817 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 8 | Partition: 2
+2026-10-26 17:43:53,819 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 5 | Partition: 1
+2026-10-26 17:43:54,823 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 1 | Partition: 2
+2026-10-26 17:43:55,826 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 1 | Partition: 2
+2026-10-26 17:43:56,830 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 4 | Partition: 1
+2026-10-26 17:43:57,833 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 8 | Partition: 2
+2026-10-26 17:43:58,837 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 7 | Partition: 0
+2026-10-26 17:43:59,840 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 7 | Partition: 0
+2026-10-26 17:44:00,843 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 10 | Partition: 0
+2026-10-26 17:44:01,846 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 8 | Partition: 2
+2026-10-26 17:44:02,846 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 4 | Partition: 1
+2026-10-26 17:47:14,919 | INFO | __main__ | <module> | Starting producer with config: {'bootstrap.servers': 'localhost:9092', 'client.id': 'producer-without-key', 'acks': 'all', 'compression.type': 'none', 'retry.backoff.ms': 1000, 'retry.backoff.max.ms': 5000, 'message.timeout.ms': 10000, 'linger.ms': 100, 'batch.num.messages': 1000}
+2026-10-26 17:47:15,927 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 17:47:16,930 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 2
+2026-10-26 17:47:17,935 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 17:47:18,947 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 2
+2026-10-26 17:47:19,949 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 0
+2026-10-26 17:47:20,954 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 17:47:24,856 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 0
+2026-10-26 17:47:25,862 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 0
+2026-10-26 17:47:26,865 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 17:47:27,868 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 0
+2026-10-26 17:47:28,869 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 0
+2026-10-26 21:47:06,005 | INFO | __main__ | <module> | Starting producer with config: {'bootstrap.servers': 'localhost:9092', 'client.id': 'producer-without-key', 'acks': 'all', 'compression.type': 'none', 'retry.backoff.ms': 1000, 'retry.backoff.max.ms': 5000, 'message.timeout.ms': 10000, 'linger.ms': 100, 'batch.num.messages': 1000}
+2026-10-26 21:47:07,113 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 2
+2026-10-26 21:47:08,119 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 21:47:09,122 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 21:47:10,126 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 21:47:11,129 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 21:47:12,132 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 2
+2026-10-26 21:47:13,136 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 0
+2026-10-26 21:47:14,139 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 21:47:15,141 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 0
+2026-10-26 21:47:16,144 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 21:47:17,145 | INFO | __main__ | delivery_report | WITHOUT KEY | Topic: messages_without_key | Key: None | Partition: 1
+2026-10-26 21:48:31,526 | INFO | __main__ | <module> | Starting producer with config: {'bootstrap.servers': 'localhost:9092', 'client.id': 'producer-with-key', 'acks': 'all', 'compression.type': 'none', 'retry.backoff.ms': 1000, 'retry.backoff.max.ms': 5000, 'message.timeout.ms': 10000, 'linger.ms': 100, 'batch.num.messages': 1000}
+2026-10-26 21:48:32,532 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 9 | Partition: 0
+2026-10-26 21:48:33,534 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 6 | Partition: 1
+2026-10-26 21:48:34,537 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 2 | Partition: 1
+2026-10-26 21:48:35,540 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 9 | Partition: 0
+2026-10-26 21:48:36,544 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 6 | Partition: 1
+2026-10-26 21:48:37,547 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 5 | Partition: 1
+2026-10-26 21:48:38,549 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 10 | Partition: 0
+2026-10-26 21:48:39,551 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 5 | Partition: 1
+2026-10-26 21:48:40,555 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 3 | Partition: 1
+2026-10-26 21:48:41,557 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 7 | Partition: 0
+2026-10-26 21:48:42,557 | INFO | __main__ | delivery_report | WITH KEY | Topic: messages_with_key | Key: 9 | Partition: 0
