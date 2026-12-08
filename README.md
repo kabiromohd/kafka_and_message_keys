@@ -8,7 +8,7 @@ How do you ensure that orders from the same customer are processed in the correc
 
 The answer: Key-Based Partitioning in Kafka.
 
-📌 How it works
+### How it works
 Suppose every order is published to an orders topic using the customer's ID as the message key.
 
 customer_101 → Order 1
@@ -19,7 +19,7 @@ customer_101 → Order 3
 
 Kafka's default key-based partitioning sends these messages to the same partition, provided the partitioning configuration remains unchanged.
 
-Why does this matter?
+### Why does this matter?
 
 ✅ Ordering: Events for the same customer maintain their order within a partition.
 
@@ -49,9 +49,7 @@ git clone https://github.com/kabiromohd/kafka_and_message_keys.git
 
 cd kafka_and_message_keys
 
-python -m venv env
-
-source env/bin/activate
+python -m venv env && source env/bin/activate
 
 pip install -r requirements.txt
 
@@ -61,10 +59,10 @@ docker compose up -d
 ```
 docker compose ps
 ```
-Once the services and up and running
+Once the services are up and running
 
 ### Create Topics on the Control Centre
-launch the Kafka control center via URL ```http://localhost:9021```
+Launch the Kafka control center via URL ```http://localhost:9021```
 
 From the Control Centre UI
 Create a topics with 3 partitions
