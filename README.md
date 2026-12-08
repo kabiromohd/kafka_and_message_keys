@@ -71,8 +71,10 @@ Create these topics with 3 partitions:
 - Topic2: ```messages_without_key```
 
 ### Run the producers applications
-- ⁠write a message with key to see if the same message with the same key goes into the same partition 
-- ⁠try without key and see if the messages are going to be distributed in a round robin fashion
+- ⁠Write messages with key to see if the same message with the same key go into the same partition.
+- ⁠Write messages without key and see if the messages are going to be distributed in a round robin fashion.
+
+Run the below command to achieve that.
   
 ```
 python producer.py
